@@ -30,6 +30,10 @@ your own browser.
   (if you have not allowed all sites, Chrome asks you first). The picture is used only to build the report
   image in your browser, and capturing stops right after.
 
+In Chrome Web Store terms, the extension handles "website content": it reads the pages you open in the
+viewer to analyse their layout and to build reports. This happens only on your device; website content is
+never transmitted, stored outside your browser or shared.
+
 ## What is stored, and where
 
 - **Settings** (viewport presets, detection thresholds, theme) are stored with `chrome.storage.sync`.
